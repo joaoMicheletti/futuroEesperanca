@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Associação Futuro Esperança | Doe e transforme</title>
+  <meta name="description" content="A Futuro Esperança apoia crianças em vulnerabilidade com mantimentos, vestimentas e cuidado. Doe R$5 ou escolha outro valor via Pix." />
+  <!-- SEO básico -->
+  <title>Associação Futuro Esperança | Doe e transforme futuros</title>
+  <meta name="description" content="Sua doação ajuda crianças com mantimentos, vestimentas, brinquedos e apoio até um lar adequado. Contribua e faça parte dessa esperança." />
+  <link rel="canonical" href="https://SEU_DOMINIO.com/" />
+
+  <!-- Open Graph (WhatsApp, Facebook, LinkedIn etc.) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Associação Futuro Esperança" />
+  <meta property="og:title" content="Associação Futuro Esperança | Doe e transforme futuros" />
+  <meta property="og:description" content="Sua doação vira cuidado real: mantimentos, vestimentas, brinquedos e apoio para crianças em vulnerabilidade. Contribua com R$ 5 ou doe via Pix." />
+  <meta property="og:url" content="https://SEU_DOMINIO.com/" />
+
+  <!-- Imagem principal do preview -->
+  <meta property="og:image" content="https://SEU_DOMINIO.com/assets/og/og-image-1200x630.jpg" />
+  <meta property="og:image:secure_url" content="https://SEU_DOMINIO.com/assets/og/og-image-1200x630.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Associação Futuro Esperança — Doe e transforme futuros" />
+
+  <!-- Fallback opcional (quadrado) -->
+  <meta property="og:image" content="https://SEU_DOMINIO.com/assets/og/og-image-1080x1080.jpg" />
+  <meta property="og:image:width" content="1080" />
+  <meta property="og:image:height" content="1080" />
+  <meta property="og:image:alt" content="Associação Futuro Esperança — Doe e transforme futuros" />
+
+  <!-- Twitter Card (também ajuda em outras plataformas) -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Associação Futuro Esperança | Doe e transforme futuros" />
+  <meta name="twitter:description" content="Sua doação vira cuidado real para crianças em vulnerabilidade. Contribua com R$ 5 ou doe via Pix." />
+  <meta name="twitter:image" content="https://SEU_DOMINIO.com/assets/og/og-image-1200x630.jpg" />
+
+  <style>
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin: 24px 0;
+    }
+
+    .media-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 18px;
+      border: 1px solid rgba(255,255,255,0.08);
+      background: rgba(255,255,255,0.04);
+      box-shadow: 0 14px 35px rgba(0,0,0,0.35);
+    }
+
+    .media-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    /* Leve efeito de vida (opcional) */
+    .media-item:hover img {
+      transform: scale(1.03);
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+      .media-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    :root{
+      --bg:#0b1220;
+      --card:#101a2e;
+      --text:#e9eefc;
+      --muted:#b9c3e6;
+      --accent:#22c55e;
+      --accent2:#38bdf8;
+      --danger:#fb7185;
+      --stroke:rgba(255,255,255,.10);
+      --shadow: 0 18px 45px rgba(0,0,0,.35);
+      --radius: 18px;
+      --max: 1080px;
+      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:var(--font);
+      color:var(--text);
+      background:
+        radial-gradient(900px 600px at 20% 0%, rgba(56,189,248,.18), transparent 60%),
+        radial-gradient(900px 600px at 90% 10%, rgba(34,197,94,.14), transparent 55%),
+        linear-gradient(180deg, #070b14, var(--bg));
+    }
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:var(--max); margin:0 auto; padding:22px}
+    header{
+      position:sticky; top:0; z-index:10;
+      backdrop-filter: blur(10px);
+      background: rgba(7,11,20,.55);
+      border-bottom: 1px solid var(--stroke);
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:16px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+      font-weight:800;
+      letter-spacing:.2px;
+    }
+    .logo{
+      width:40px; height:40px; border-radius:12px;
+      background: linear-gradient(135deg, rgba(34,197,94,.95), rgba(56,189,248,.95));
+      box-shadow: var(--shadow);
+    }
+    .navlinks{
+      display:flex; gap:16px; align-items:center;
+      color:var(--muted);
+      font-weight:600;
+      font-size:14px;
+    }
+    .navlinks a{opacity:.9}
+    .navlinks a:hover{opacity:1}
+    .hero{
+      padding:34px 0 16px;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    @media (max-width: 900px){
+      .grid{grid-template-columns:1fr}
+      .navlinks{display:none}
+    }
+    .card{
+      background: rgba(16,26,46,.82);
+      border: 1px solid var(--stroke);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .pad{padding:22px}
+    h1{
+      margin:0 0 10px;
+      font-size: clamp(28px, 4vw, 44px);
+      line-height:1.05;
+      letter-spacing:-.8px;
+    }
+    .subtitle{
+      margin:0 0 18px;
+      color:var(--muted);
+      font-size: 16px;
+      line-height:1.6;
+      max-width: 56ch;
+    }
+    .badges{display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 0}
+    .badge{
+      padding:8px 10px;
+      border:1px solid var(--stroke);
+      border-radius: 999px;
+      color: #dbe7ff;
+      font-weight:700;
+      font-size:13px;
+      background: rgba(255,255,255,.04);
+    }
+    .ctaRow{display:flex; gap:10px; flex-wrap:wrap; margin-top:18px}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap:10px;
+      border-radius: 14px;
+      padding: 12px 14px;
+      border: 1px solid var(--stroke);
+      font-weight:800;
+      cursor:pointer;
+      user-select:none;
+      transition: transform .12s ease, opacity .12s ease;
+      white-space:nowrap;
+    }
+    .btn:hover{transform: translateY(-1px)}
+    .btnPrimary{
+      background: linear-gradient(135deg, rgba(34,197,94,.95), rgba(34,197,94,.70));
+      color: #071012;
+      border-color: rgba(34,197,94,.35);
+    }
+    .btnGhost{
+      background: rgba(255,255,255,.05);
+      color: var(--text);
+    }
+    .btnInfo{
+      background: linear-gradient(135deg, rgba(56,189,248,.95), rgba(56,189,248,.65));
+      color: #071012;
+      border-color: rgba(56,189,248,.35);
+    }
+    .videoBox{
+      aspect-ratio: 16 / 9;
+      background: linear-gradient(135deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      border-bottom: 1px solid var(--stroke);
+      display:flex; align-items:center; justify-content:center;
+      color: var(--muted);
+      font-weight:700;
+    }
+    .section{padding:18px 0}
+    h2{margin:0 0 10px; font-size:22px; letter-spacing:-.2px}
+    p{margin:0; color:var(--muted); line-height:1.7}
+    .list{
+      margin:12px 0 0; padding:0; list-style:none;
+      display:grid; gap:10px;
+    }
+    .li{
+      padding:12px 12px;
+      border:1px solid var(--stroke);
+      border-radius: 14px;
+      background: rgba(255,255,255,.03);
+      color: #d7e2ff;
+      font-weight:650;
+    }
+    .donateGrid{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+      align-items:stretch;
+    }
+    @media (max-width: 700px){
+      .donateGrid{grid-template-columns:1fr}
+    }
+    .amounts{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:10px;
+      margin-top:10px;
+    }
+    .amountBtn{
+      background: rgba(255,255,255,.05);
+      border:1px solid var(--stroke);
+      border-radius:14px;
+      padding:12px;
+      font-weight:900;
+      text-align:center;
+    }
+    .amountBtn:hover{border-color: rgba(34,197,94,.45)}
+    .pixBox{
+      padding:14px;
+      border:1px dashed rgba(255,255,255,.20);
+      border-radius:14px;
+      background: rgba(0,0,0,.18);
+      color:#dbe7ff;
+      margin-top:12px;
+      word-break:break-all;
+      font-weight:750;
+    }
+    .note{
+      margin-top:10px;
+      font-size:13px;
+      color: rgba(185,195,230,.9);
+      line-height:1.5;
+    }
+    footer{
+      margin-top:24px;
+      padding:20px 0 26px;
+      border-top:1px solid var(--stroke);
+      color: rgba(185,195,230,.95);
+      font-size:13px;
+      line-height:1.6;
+    }
+    .imglog {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .smallLinks{display:flex; flex-wrap:wrap; gap:12px; margin-top:10px}
+    .smallLinks a{opacity:.9}
+    .smallLinks a:hover{opacity:1}
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <img class="imglog" src="assets/ChatGPT Image 10 de fev. de 2026, 12_47_49.png" alt="logo">
+        </div>
+        <div>
+          <div>Associação Futuro Esperança</div>
+          <div style="font-size:12px;color:var(--muted);font-weight:700;margin-top:2px;">Projeto social • Doações • Cuidado</div>
+        </div>
+      </div>
+
+      <nav class="navlinks" aria-label="Navegação">
+        <a href="#sobre">Sobre</a>
+        <a href="#transparencia">Transparência</a>
+        <a href="#doar">Doar</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <a class="btn btnPrimary" href="#doar">Doar agora</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="hero grid">
+      <div class="card pad">
+        <h1>Pequenas doações. <br/>Grandes recomeços.</h1>
+        <p class="subtitle">
+          A <strong>Futuro Esperança</strong> apoia crianças em situação de vulnerabilidade por meio de doações.
+          Com a sua contribuição, garantimos <strong>mantimentos, vestimentas, brinquedos e cuidados básicos</strong>,
+          oferecendo suporte até que encontrem um <strong>ambiente seguro e adequado</strong>.
+        </p>
+
+        <div class="ctaRow">
+          <!-- Trocar href pelo link real do pagamento (Pix/checkout) -->
+          <a class="btn btnPrimary" href="SEU-LINK-DOAR-5" aria-label="Doar R$ 5 agora">Doar R$ 5 agora</a>
+          <a class="btn btnGhost" href="#doar" aria-label="Escolher outro valor">Quero doar outro valor</a>
+          <a class="btn btnInfo" href="#contato" aria-label="Falar com a associação">Falar com a gente</a>
+        </div>
+
+        <div class="badges" aria-label="Destaques">
+          <div class="badge">Doação rápida</div>
+          <div class="badge">Transparência</div>
+          <div class="badge">Impacto real</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <!-- Substituir por um embed de vídeo (YouTube/Vimeo) ou um <video> -->
+        <section class="media-grid">
+          <div class="media-item">
+            <img src="assets/1.jpg" alt="Crianças em momento de alegria" />
+          </div>
+          <div class="media-item">
+            <img src="assets/2.jpg" alt="Atividade com crianças" />
+          </div>
+          <div class="media-item">
+            <img src="assets/3.jpg" alt="Cuidado e acolhimento" />
+          </div>
+          <div class="media-item">
+            <img src="assets/4.jpg" alt="Esperança e futuro" />
+          </div>
+        </section>
+
+        <div class="pad">
+          <h2 style="margin:0 0 8px;">Veja o impacto de perto</h2>
+          <p>Um gesto simples muda o dia — e às vezes muda uma história inteira.</p>
+          <p class="note">Dica: use imagens leves (crianças brincando/atividades), com cuidado para preservar privacidade e segurança.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section grid">
+      <div class="card pad">
+        <h2>O que fazemos, na prática</h2>
+        <p>Transformamos doações em apoio real e imediato para crianças que precisam de cuidado e suporte.</p>
+        <ul class="list">
+          <li class="li">Mantimentos e itens essenciais para o dia a dia</li>
+          <li class="li">Roupas e calçados para cada fase</li>
+          <li class="li">Brinquedos e atividades que devolvem infância e alegria</li>
+          <li class="li">Acompanhamento e encaminhamento até um lar adequado</li>
+        </ul>
+      </div>
+
+      <div id="transparencia" class="card pad">
+        <h2>Para onde vai a sua doação</h2>
+        <p>
+          Toda contribuição é direcionada para necessidades do processo de assistência, com responsabilidade e propósito.
+        </p>
+        <ul class="list">
+          <li class="li">Alimentos e itens de higiene</li>
+          <li class="li">Vestimentas (roupas, calçados e cobertores)</li>
+          <li class="li">Brinquedos e materiais para atividades</li>
+          <li class="li">Apoio logístico do atendimento (quando necessário)</li>
+        </ul>
+        <p class="note"><strong>Aqui, cada real tem propósito.</strong> Cada doação tem destino.</p>
+      </div>
+    </section>
+
+    <!-- DOAÇÃO -->
+    <section id="doar" class="section donateGrid">
+      <div class="card pad">
+        <h2>Escolha um valor e doe agora</h2>
+        <p>Rápido, seguro e direto. Sua doação mantém esse cuidado acontecendo.</p>
+
+        <div class="amounts" role="list" aria-label="Valores de doação">
+          <a class="amountBtn" href="SEU-LINK-DOAR-5">Doar R$ 5</a>
+          <a class="amountBtn" href="SEU-LINK-DOAR-10">Doar R$ 10</a>
+          <a class="amountBtn" href="SEU-LINK-DOAR-25">Doar R$ 25</a>
+          <a class="amountBtn" href="SEU-LINK-DOAR-50">Doar R$ 50</a>
+        </div>
+
+        <p class="note">Se você preferir, pode doar via Pix usando a chave abaixo.</p>
+
+        <div class="pixBox" aria-label="Chave Pix">
+          Chave Pix: 85607df4-d073-4a32-afa5-87b9cebe84c5
+        </div>
+
+      
+      </div>
+
+      <div id="contato" class="card pad">
+        <h2>Quer doar um valor maior?</h2>
+        <p>Se você deseja contribuir com um valor acima dos botões, fale com a gente ou use a chave Pix.</p>
+
+        <div class="ctaRow" style="margin-top:14px;">
+          <!-- Trocar pelo link real do WhatsApp -->
+          <a class="btn btnInfo" href="https://wa.me/55SEUNUMEROAQUI" target="_blank" rel="noopener">
+            Falar no WhatsApp
+          </a>
+          <a class="btn btnGhost" href="#transparencia">Ver transparência</a>
+        </div>
+
+        <p class="note">
+          Se preferir enviar comprovante, a gente confirma o recebimento e registra sua contribuição com carinho e responsabilidade.
+        </p>
+
+        
+      </div>
+    </section>
+
+    <footer>
+      <strong>Associação Futuro Esperança</strong><br/>
+      
+      <div class="smallLinks">
+        <a href="#doar">Doar</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#transparencia">Transparência</a>
+      </div>
+      <div style="margin-top:10px;opacity:.95;">
+        Obrigado por acreditar que esperança se constrói com atitudes.
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

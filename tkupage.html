@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gratidão | Associação Futuro Esperança</title>
+  <meta name="description" content="Obrigado por contribuir com o futuro. Sua doação gera cuidado, esperança e transformação." />
+
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#101a2e;
+      --text:#e9eefc;
+      --muted:#b9c3e6;
+      --accent:#22c55e;
+      --accent2:#38bdf8;
+      --stroke:rgba(255,255,255,.10);
+      --shadow: 0 18px 45px rgba(0,0,0,.35);
+      --radius: 18px;
+      --max: 900px;
+      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+    }
+
+    *{box-sizing:border-box}
+
+    body{
+      margin:0;
+      font-family:var(--font);
+      color:var(--text);
+      background:
+        radial-gradient(900px 600px at 20% 0%, rgba(56,189,248,.18), transparent 60%),
+        radial-gradient(900px 600px at 90% 10%, rgba(34,197,94,.14), transparent 55%),
+        linear-gradient(180deg, #070b14, var(--bg));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+      padding:24px;
+    }
+
+    .wrap{
+      max-width:var(--max);
+      width:100%;
+    }
+
+    .card{
+      background: rgba(16,26,46,.85);
+      border:1px solid var(--stroke);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      overflow:hidden;
+    }
+
+    .videoBox{
+      aspect-ratio:16/9;
+      background: linear-gradient(135deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:var(--muted);
+      font-weight:700;
+    }
+
+    .content{
+      padding:26px 24px 30px;
+      text-align:center;
+    }
+
+    h1{
+      margin:0 0 14px;
+      font-size:clamp(26px, 4vw, 36px);
+      letter-spacing:-.6px;
+    }
+
+    p{
+      margin:0 0 14px;
+      color:var(--muted);
+      line-height:1.7;
+      font-size:16px;
+    }
+
+    .highlight{
+      color:#ffffff;
+      font-weight:600;
+    }
+
+    .signature{
+      margin-top:18px;
+      font-size:14px;
+      color:rgba(185,195,230,.95);
+    }
+    .video {
+      width:90%;
+      height:100%;
+      object-fit:cover;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="wrap">
+    <section class="card">
+
+      <!-- VSL -->
+      <div class="videoBox">
+        <!-- Substitua por iframe ou tag <video> -->
+            <video class="video" controls>
+              <source src="assets/0210.mp4" type="video/mp4">
+              Seu navegador não suporta a tag de vídeo. <a href="https://www.dropbox.com/s/0h8l7j1n9y5v6s/vsl-thanks.mp4?raw=1">Clique aqui para assistir</a>.
+            </video>
+      </div>
+
+      <!-- Texto de Gratidão -->
+      <div class="content">
+        <h1>Gratidão transforma futuros.</h1>
+
+        <p>
+          Sua contribuição chegou.<br/>
+          E com ela, chegaram <span class="highlight">cuidado, presença e esperança</span>.
+        </p>
+
+        <p>
+          Cada doação feita à <strong>Associação Futuro Esperança</strong> se transforma em apoio real:
+          alimento, vestimenta, carinho, proteção e a chance de um futuro mais seguro para quem mais precisa.
+        </p>
+
+        <p>
+          Hoje, você não apenas ajudou.<br/>
+          Você <span class="highlight">fez parte de uma história que continua</span>.
+        </p>
+
+        <div class="signature">
+          Em nome de todas as crianças que recebem esse cuidado:<br/>
+          <strong>muito obrigado.</strong><br/><br/>
+          — Associação Futuro Esperança
+        </div>
+      </div>
+
+    </section>
+  </main>
+</body>
+</html>
